@@ -1,0 +1,113 @@
+/* Tokens semânticos dark-first (WCAG 2.2 AA) para ambiente de estudo AdvPL e TLPP */
+:root,
+[data-theme='dark'] {
+  --bg-page: #0B0F14;
+  --bg-surface: #111822;
+  --bg-subtle: #172130;
+  --bg-elevated: #1D283A;
+  --bg-code: #0D131C;
+  --border-default: #263244;
+  --border-strong: #3B4B64;
+
+  --text-primary: #F1F5F9;
+  --text-secondary: #94A3B8;
+  --text-muted: #7C8EA6;
+  --text-inverse: #062825;
+
+  --accent-primary: #2DD4BF;
+  --accent-primary-hover: #5EEAD4;
+  --accent-soft: #102F35;
+  --accent-border: #1F5B5B;
+
+  --status-success-text: #86EFAC;
+  --status-success-bg: #0D291B;
+  --status-success-border: #1E5A3A;
+
+  /* Feedback de ajuste em âmbar acolhedor para evitar ansiedade (TDA-friendly) */
+  --status-warm-text: #FCD34D;
+  --status-warm-bg: #451A03;
+  --status-warm-border: #92400E;
+
+  /* Identidade visual distinta para cada um dos 6 Ranks */
+  --rank-1: #94A3B8;
+  --rank-1-soft: #19222E;
+  --rank-2: #D97706;
+  --rank-2-soft: #2A1C0B;
+  --rank-3: #CBD5E1;
+  --rank-3-soft: #1E2836;
+  --rank-4: #FBBF24;
+  --rank-4-soft: #2E230A;
+  --rank-5: #38BDF8;
+  --rank-5-soft: #0F2536;
+  --rank-6: #A78BFA;
+  --rank-6-soft: #231B38;
+
+  /* Realce sintático para AdvPL e TLPP (WCAG AA sobre --bg-code #0D131C) */
+  --syn-keyword: #C084FC;
+  --syn-type: #38BDF8;
+  --syn-string: #86EFAC;
+  --syn-comment: #7C8EA6;
+  --syn-number: #FBBF24;
+  --syn-directive: #2DD4BF;
+  --syn-operator: #F472B6;
+  --syn-plain: #E2E8F0;
+
+  --focus-ring: #2DD4BF;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+}
+
+[data-theme='light'] {
+  --bg-page: #F8FAFC;
+  --bg-surface: #FFFFFF;
+  --bg-subtle: #EFF4F8;
+  --bg-elevated: #E2E8F0;
+  --bg-code: #F1F5F9;
+  --border-default: #CBD5E1;
+  --border-strong: #94A3B8;
+
+  --text-primary: #0F172A;
+  --text-secondary: #475569;
+  --text-muted: #64748B;
+  --text-inverse: #FFFFFF;
+
+  --accent-primary: #0F766E;
+  --accent-primary-hover: #0D5E58;
+  --accent-soft: #CCFBF1;
+  --accent-border: #5EEAD4;
+
+  --status-success-text: #166534;
+  --status-success-bg: #ECFDF5;
+  --status-success-border: #86EFAC;
+
+  --status-warm-text: #92400E;
+  --status-warm-bg: #FEF3C7;
+  --status-warm-border: #F59E0B;
+
+  /* Identidade visual dos 6 Ranks no tema claro */
+  --rank-1: #475569;
+  --rank-1-soft: #F1F5F9;
+  --rank-2: #B45309;
+  --rank-2-soft: #FEF3C7;
+  --rank-3: #334155;
+  --rank-3-soft: #E2E8F0;
+  --rank-4: #A16207;
+  --rank-4-soft: #FEF9C3;
+  --rank-5: #0369A1;
+  --rank-5-soft: #E0F2FE;
+  --rank-6: #6D28D9;
+  --rank-6-soft: #EDE9FE;
+
+  /* Realce sintático no tema claro (WCAG AA sobre --bg-code #F1F5F9) */
+  --syn-keyword: #7E22CE;
+  --syn-type: #0369A1;
+  --syn-string: #15803D;
+  --syn-comment: #64748B;
+  --syn-number: #B45309;
+  --syn-directive: #0F766E;
+  --syn-operator: #BE185D;
+  --syn-plain: #0F172A;
+
+  --focus-ring: #0F766E;
+}

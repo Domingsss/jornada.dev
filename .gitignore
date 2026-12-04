@@ -1,0 +1,22 @@
+# Dependências e builds
+node_modules/
+dist/
+dist-exe/
+release/
+build/
+
+# Variáveis de ambiente com credenciais (nunca commitar segredos)
+.env
+.env.*
+!.env.example
+backend/.env
+backend/.env.*
+!backend/.env.example
+
+# Dados locais de fallback e relatórios temporários
+backend/data/*.json
+a11y-reports/
+coverage/
+*.log
+.DS_Store
+Thumbs.db

@@ -1,0 +1,14 @@
+{
+  "name": "jornadas-advpl-tlpp",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Plataforma local de aprendizado AdvPL & TLPP (TOTVS Protheus) com acessibilidade WCAG 2.2 AA e UX focada para TDA/ansiedade",
+  "scripts": {
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build": "npm --prefix frontend run build && npm --prefix backend run build",
+    "test": "npm --prefix backend test && npm --prefix frontend test",
+    "typecheck": "npm --prefix backend run typecheck && npm --prefix frontend run typecheck",
+    "start": "npm --prefix backend run start"
+  }
+}
